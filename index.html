@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fintrack for Mac</title>
+<meta name="description" content="A household's net worth, kept on your own Mac. Download fintrack for macOS.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: light-dark(#f4f1ec, #13151c); --text: light-dark(#1d2030, #eceef5);
+    --muted: light-dark(#5c6070, #a3a8b8); --line: light-dark(#ddd8cf, #2b2e3a);
+    --accent: light-dark(#4453a6, #a9b7f7); --on-accent: light-dark(#fff, #13151c);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 system-ui, sans-serif; }
+  main { max-width: 36rem; margin: 0 auto; padding: 14vh 1.5rem 4rem; }
+  img { display: block; width: 104px; height: 104px; margin-left: -10px; }
+  h1 { font-size: 2.5rem; line-height: 1.1; letter-spacing: -.02em; margin: 1rem 0 .75rem; }
+  h2 { font-size: 1.05rem; margin: 2.5rem 0 .5rem; padding-top: 2rem; border-top: 1px solid var(--line); }
+  p { margin: 0 0 1rem; } ol { margin: 0; padding-left: 1.25rem; } li { margin-bottom: .35rem; }
+  a { color: var(--accent); }
+  .get { display: inline-block; margin-top: .75rem; padding: .8rem 1.4rem; border-radius: 10px;
+         background: var(--accent); color: var(--on-accent); font-weight: 600; text-decoration: none; }
+  .get:hover { filter: brightness(1.08); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .small { color: var(--muted); font-size: .9rem; margin-top: .75rem; }
+</style>
+</head>
+<body>
+<main>
+  <img src="icon.svg" alt="">
+  <h1>fintrack</h1>
+  <p>Your household's net worth, spending and savings in one place, kept on your own Mac and encrypted with your passphrase.</p>
+  <a class="get" href="https://github.com/mvisonneau/fintrack-releases/releases/latest/download/fintrack-darwin-universal.zip">Download for macOS</a>
+  <p class="small">macOS 12 or later, Apple silicon and Intel.
+    <a href="https://github.com/mvisonneau/fintrack-releases/releases">All versions and checksums</a></p>
+
+  <h2>Install</h2>
+  <ol>
+    <li>Open the downloaded zip.</li>
+    <li>Drag fintrack to your Applications folder and open it.</li>
+    <li>Choose a passphrase, or pick <em>Open the demo</em> to look around with made-up data.</li>
+  </ol>
+  <p class="small">Keep the recovery key it shows you: without it or your passphrase, nobody can open your data.
+    fintrack looks for new versions by itself and asks before restarting into one.</p>
+</main>
+</body>
+</html>
